@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Jaxongir — Professional Web Developer Portfolio. Zamonaviy va responsive web loyihalar."
+    >
+
+    <meta name="author" content="Jaxongir">
+
+    <title>Jaxongir | Web Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         SCROLL PROGRESS
+    ========================== -->
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header" id="header">
+
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span>Jaxongir</span>
+            </a>
+
+            <nav class="navbar" id="navbar">
+
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+            </nav>
+
+            <div class="nav-actions">
+
+                <button
+                    class="theme-toggle"
+                    id="themeToggle"
+                    aria-label="Rejimni almashtirish"
+                >
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Menyuni ochish"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main>
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section class="hero section" id="home">
+
+            <div class="hero-bg"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content reveal">
+
+                    <div class="available-badge">
+                        <span class="status-dot"></span>
+                        Yangi loyihalar uchun ochiqman
+                    </div>
+
+                    <p class="hero-small-title">
+                        SALOM, MEN
+                    </p>
+
+                    <h1>
+                        Jaxongir
+                        <span>Web Developer</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Zamonaviy, tezkor va foydalanuvchi uchun qulay
+                        web-saytlar yarataman. G‘oyalarni real va professional
+                        raqamli mahsulotlarga aylantirishni yaxshi ko‘raman.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="btn btn-primary">
+                            Loyihalarimni ko‘rish
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#contact" class="btn btn-secondary">
+                            Bog‘lanish
+                        </a>
+
+                    </div>
+
+                    <div class="hero-socials">
+
+                        <a href="#" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                        <a href="#" aria-label="Telegram">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HERO CODE CARD -->
+
+                <div class="hero-visual reveal">
+
+                    <div class="code-window">
+
+                        <div class="window-top">
+
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <span class="window-title">
+                                portfolio.js
+                            </span>
+
+                        </div>
+
+                        <div class="code-content">
+
+<pre><code><span class="code-purple">const</span> developer = {
+    <span class="code-blue">name</span>: <span class="code-green">"Jaxongir"</span>,
+    <span class="code-blue">role</span>: <span class="code-green">"Web Developer"</span>,
+
+    <span class="code-blue">skills</span>: [
+        <span class="code-green">"HTML"</span>,
+        <span class="code-green">"CSS"</span>,
+        <span class="code-green">"JavaScript"</span>,
+        <span class="code-green">"UI/UX"</span>
+    ],
+
+    <span class="code-blue">passion</span>: <span class="code-green">"Creating"</span>
+};
+
+<span class="code-purple">console</span>.log(
+    <span class="code-green">"Let's build something great!"</span>
+);</code></pre>
+
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card card-one">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Clean Code</span>
+                    </div>
+
+                    <div class="floating-card card-two">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>Fast Website</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-down">
+                <span>Scroll Down</span>
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+
+        <section class="about section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-number">01</span>
+
+                    <div>
+                        <p class="section-label">MEN HAQIMDA</p>
+                        <h2>About Me</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="about-grid">
+
+                    <div class="about-text reveal">
+
+                        <p class="about-lead">
+                            Men zamonaviy web texnologiyalar yordamida
+                            professional va interaktiv saytlar yaratishga
+                            qiziqadigan dasturchiman.
+                        </p>
+
+                        <p>
+                            Mening asosiy maqsadim — faqat chiroyli ko‘rinadigan
+                            emas, balki tez ishlaydigan, responsive va
+                            foydalanuvchiga qulay web tajriba yaratish.
+                        </p>
+
+                        <p>
+                            Har bir loyihada clean code, yaxshi UX/UI va
+                            performance'ga katta e’tibor beraman.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+                            Men bilan ishlash
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <div class="skills-container reveal">
+
+                        <h3>My Skills</h3>
+
+                        <div class="skills">
+
+                            <span class="skill">
+                                <i class="fa-brands fa-html5"></i>
+                                HTML5
+                            </span>
+
+                            <span class="skill">
+                                <i class="fa-brands fa-css3-alt"></i>
+                                CSS3
+                            </span>
+
+                            <span class="skill">
+                                <i class="fa-brands fa-js"></i>
+                                JavaScript
+                            </span>
+
+                            <span class="skill">
+                                <i class="fa-solid fa-mobile-screen"></i>
+                                Responsive
+                            </span>
+
+                            <span class="skill">
+                                <i class="fa-solid fa-palette"></i>
+                                UI/UX
+                            </span>
+
+                            <span class="skill">
+                                <i class="fa-brands fa-git-alt"></i>
+                                Git
+                            </span>
+
+                            <span class="skill">
+                                <i class="fa-brands fa-github"></i>
+                                GitHub
+                            </span>
+
+                            <span class="skill">
+                                <i class="fa-solid fa-chart-line"></i>
+                                Chart.js
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stats reveal">
+
+                    <div class="stat">
+                        <strong data-count="10">0</strong>
+                        <span>Projects</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong data-count="8">0</strong>
+                        <span>Technologies</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong data-count="100">0</strong>
+                        <span>% Passion</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong data-count="24">0</strong>
+                        <span>Support</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PROJECTS
+        ========================== -->
+
+        <section class="projects section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-number">02</span>
+
+                    <div>
+                        <p class="section-label">PORTFOLIO</p>
+                        <h2>My Projects</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="projects-filter reveal">
+
+                    <button class="filter-btn active" data-filter="all">
+                        Barchasi
+                    </button>
+
+                    <button class="filter-btn" data-filter="web">
+                        Web
+                    </button>
+
+                    <button class="filter-btn" data-filter="dashboard">
+                        Dashboard
+                    </button>
+
+                    <button class="filter-btn" data-filter="ui">
+                        UI/UX
+                    </button>
+
+                </div>
+
+
+                <div class="projects-grid" id="projectsGrid">
+
+
+                    <!-- PROJECT 1 -->
+
+                    <article
+                        class="project-card reveal"
+                        data-category="web"
+                    >
+
+                        <div class="project-image gradient-one">
+
+                            <div class="project-browser">
+
+                                <div class="browser-top">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="browser-body">
+
+                                    <div class="mock-nav"></div>
+
+                                    <div class="mock-content">
+
+                                        <div class="mock-text"></div>
+                                        <div class="mock-text small"></div>
+
+                                        <div class="mock-buttons">
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-top">
+
+                                <span class="project-category">
+                                    WEB DEVELOPMENT
+                                </span>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </div>
+
+                            <h3>Modern Landing Page</h3>
+
+                            <p>
+                                Zamonaviy biznes uchun responsive va
+                                professional landing page.
+                            </p>
+
+                            <div class="tech-list">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <button
+                                class="project-link"
+                                data-project="landing"
+                            >
+                                Ko‘rish
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2 -->
+
+                    <article
+                        class="project-card reveal"
+                        data-category="dashboard"
+                    >
+
+                        <div class="project-image gradient-two">
+
+                            <div class="dashboard-mock">
+
+                                <div class="dash-sidebar"></div>
+
+                                <div class="dash-main">
+
+                                    <div class="dash-cards">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+
+                                    <div class="dash-chart"></div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-top">
+
+                                <span class="project-category">
+                                    DASHBOARD
+                                </span>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </div>
+
+                            <h3>Analytics Dashboard</h3>
+
+                            <p>
+                                Ma’lumotlarni grafik va statistikalar
+                                orqali ko‘rsatadigan dashboard.
+                            </p>
+
+                            <div class="tech-list">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JS</span>
+                                <span>Chart.js</span>
+                            </div>
+
+                            <button
+                                class="project-link"
+                                data-project="dashboard"
+                            >
+                                Ko‘rish
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 3 -->
+
+                    <article
+                        class="project-card reveal"
+                        data-category="ui"
+                    >
+
+                        <div class="project-image gradient-three">
+
+                            <div class="phone-mock">
+
+                                <div class="phone-camera"></div>
+
+                                <div class="phone-screen">
+
+                                    <div class="phone-header"></div>
+
+                                    <div class="phone-avatar"></div>
+
+                                    <div class="phone-line"></div>
+                                    <div class="phone-line short"></div>
+
+                                    <div class="phone-box"></div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-top">
+
+                                <span class="project-category">
+                                    UI / UX
+                                </span>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </div>
+
+                            <h3>Mobile App UI</h3>
+
+                            <p>
+                                Mobil ilova uchun zamonaviy va minimal
+                                UI/UX dizayn konsepti.
+                            </p>
+
+                            <div class="tech-list">
+                                <span>UI/UX</span>
+                                <span>Figma</span>
+                                <span>CSS</span>
+                            </div>
+
+                            <button
+                                class="project-link"
+                                data-project="mobile"
+                            >
+                                Ko‘rish
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 4 -->
+
+                    <article
+                        class="project-card reveal"
+                        data-category="web"
+                    >
+
+                        <div class="project-image gradient-four">
+
+                            <div class="ecommerce-mock">
+
+                                <div class="shop-header"></div>
+
+                                <div class="shop-products">
+
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-top">
+
+                                <span class="project-category">
+                                    WEB DEVELOPMENT
+                                </span>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </div>
+
+                            <h3>Online Store</h3>
+
+                            <p>
+                                Mahsulotlarni ko‘rsatish va sotish uchun
+                                zamonaviy online shop interfeysi.
+                            </p>
+
+                            <div class="tech-list">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <button
+                                class="project-link"
+                                data-project="shop"
+                            >
+                                Ko‘rish
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+
+        <section class="contact section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-number">03</span>
+
+                    <div>
+                        <p class="section-label">ALOQA</p>
+                        <h2>Let's Work Together</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+                    <div class="contact-info reveal">
+
+                        <p class="contact-lead">
+                            Sizda loyiha g‘oyasi bormi?
+                            Keling, uni birgalikda real loyihaga aylantiramiz.
+                        </p>
+
+                        <div class="contact-items">
+
+                            <a href="mailto:yourmail@gmail.com" class="contact-item">
+
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+
+                                <div>
+                                    <small>Email</small>
+                                    <span>yourmail@gmail.com</span>
+                                </div>
+
+                            </a>
+
+
+                            <a href="#" class="contact-item">
+
+                                <div class="contact-icon">
+                                    <i class="fa-brands fa-telegram"></i>
+                                </div>
+
+                                <div>
+                                    <small>Telegram</small>
+                                    <span>@yourusername</span>
+                                </div>
+
+                            </a>
+
+
+                            <div class="contact-item">
+
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+
+                                <div>
+                                    <small>Location</small>
+                                    <span>Uzbekistan</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <form class="contact-form reveal" id="contactForm">
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Ismingiz
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Ismingizni kiriting"
+                            >
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="example@gmail.com"
+                            >
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">
+                                Xabar
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="6"
+                                placeholder="Loyihangiz haqida yozing..."
+                            ></textarea>
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary submit-btn"
+                        >
+                            Xabar yuborish
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    <span class="logo-symbol">&lt;/&gt;</span>
+                    <span>Jaxongir</span>
+                </a>
+
+                <p>
+                    Ideas into digital experiences.
+                </p>
+
+            </div>
+
+
+            <div class="footer-socials">
+
+                <a href="#" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="#" aria-label="Telegram">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+            </div>
+
+
+            <p class="copyright">
+                © <span id="currentYear"></span> Jaxongir.
+                Barcha huquqlar himoyalangan.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         PROJECT MODAL
+    ========================== -->
+
+    <div class="modal" id="projectModal">
+
+        <div class="modal-overlay"></div>
+
+        <div class="modal-box">
+
+            <button
+                class="modal-close"
+                id="modalClose"
+                aria-label="Yopish"
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <span class="modal-category" id="modalCategory">
+                PROJECT
+            </span>
+
+            <h2 id="modalTitle">
+                Project
+            </h2>
+
+            <p id="modalDescription">
+                Project description
+            </p>
+
+            <div class="modal-tech" id="modalTech"></div>
+
+            <div class="modal-buttons">
+
+                <a href="#" class="btn btn-primary" id="liveLink">
+                    Live Demo
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="#" class="btn btn-secondary" id="githubLink">
+                    GitHub
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         TOAST
+    ========================== -->
+
+    <div class="toast" id="toast">
+
+        <div class="toast-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+
+        <div>
+            <strong id="toastTitle">Muvaffaqiyatli!</strong>
+            <p id="toastMessage">
+                Amal muvaffaqiyatli bajarildi.
+            </p>
+        </div>
+
+        <button id="toastClose">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         BACK TO TOP
+    ========================== -->
+
+    <button
+        class="back-top"
+        id="backTop"
+        aria-label="Yuqoriga"
+    >
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
